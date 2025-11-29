@@ -1,0 +1,3 @@
+First line
+Inserted in middle
+Third line
